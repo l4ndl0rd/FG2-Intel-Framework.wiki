@@ -17,9 +17,9 @@ This wiki documents setup, configuration, completion effects, troubleshooting, a
 - [destroyObject](Completion-destroyObject)
 - [hideObjectGlobal](Completion-hideObjectGlobal)
 - [setVariable](Completion-setVariable)
-- [executeScript](Completion-executeScript)
+- [Execute-Script](Completion-executeScript)
 - [revealMarker](Completion-revealMarker)
-- [unlockDoor](Completion-unlockDoor)
+- [unlockDoor](Door-Unlocking)
 - [globalEvent](Completion-globalEvent)
 
 ## Multiplayer
