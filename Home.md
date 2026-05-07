@@ -8,6 +8,7 @@ This wiki documents setup, configuration, completion effects, troubleshooting, a
 - [[Device-Setup]]
 - [[Job-Configuration]]
 - [[Completion-Effects]]
+- [[Execute-Script]]
 - [[Door-Unlocking]]
 - [[Marker-Reveal]]
 - [[Global-Events]]
