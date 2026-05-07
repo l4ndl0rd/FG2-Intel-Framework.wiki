@@ -6,7 +6,7 @@ This wiki documents setup, configuration, completion effects, troubleshooting, a
 
 - [Installation](Installation)
 - [Folder Structure](Folder-Structure)
-- [Basic Device Setup](Basic-Device-Setup)
+- [Basic Device Setup](Device-Setup)
 - [Job Configuration](Job-Configuration)
 
 ## Core Systems
@@ -17,10 +17,10 @@ This wiki documents setup, configuration, completion effects, troubleshooting, a
 - [destroyObject](Completion-destroyObject)
 - [hideObjectGlobal](Completion-hideObjectGlobal)
 - [setVariable](Completion-setVariable)
-- [Execute-Script](Completion-executeScript)
-- [revealMarker](Completion-revealMarker)
+- [executeScript](Execute-Script)
+- [revealMarker](Marker-Reveal)
 - [unlockDoor](Door-Unlocking)
-- [globalEvent](Completion-globalEvent)
+- [globalEvent](Global-Events)
 
 ## Multiplayer
 - [Multiplayer Notes](Multiplayer-Notes)
