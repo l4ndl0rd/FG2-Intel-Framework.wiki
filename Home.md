@@ -4,29 +4,30 @@ This wiki documents setup, configuration, completion effects, troubleshooting, a
 
 ## Getting Started
 
-- [Installation](Installation)
-- [Folder Structure](Folder-Structure)
-- [Basic Device Setup](Device-Setup)
-- [Job Configuration](Job-Configuration)
+- [Installation](Start-Installation)
+- [Folder Structure](Start-Folder-Structure)
+- [Basic Device Setup](Start-Device-Setup)
+- [Job Configuration](Start-Job-Configuration)
 
 ## Core Systems
-- [Completion Effects](Completion-Effects)
+- [Completion Effects](Core-Completion-Effects)
 
 ## Completion Effects
-- [deleteObject](Delete-Object)
-- [destroyObject](Destroy-Object)
-- [hideObjectGlobal](Hide-Object)
-- [setVariable](Set-Variable)
-- [executeScript](Execute-Script)
-- [revealMarker](Marker-Reveal)
-- [unlockDoor](Door-Unlocking)
-- [globalEvent](Global-Events)
+- [deleteObject](Comp-Delete-Object)
+- [destroyObject](Comp-Destroy-Object)
+- [hideObjectGlobal](Comp-Hide-Object)
+- [setVariable](Comp-Set-Variable)
+- [executeScript](Comp-Execute-Script)
+- [revealMarker](Comp-Marker-Reveal)
+- [unlockDoor](Comp-Door-Unlocking)
+- [globalEvent](Comp-Global-Events)
 
 ## Multiplayer
-- [Multiplayer Notes](Multiplayer-Notes)
+- [Multiplayer Notes](MP-Multiplayer-Notes)
 
 ## Development
-- [Debugging](Debugging)
-- [Logging](Logging)
-- [Troubleshooting](Troubleshooting)
-- [Roadmap](Roadmap)
+- [Debugging](Dev-Debugging)
+- [Logging](Dev-Logging)
+- [Troubleshooting](Dev-Troubleshooting)
+- [Git Workflow](Dev-Git-Workflow)
+- [Roadmap](Dev-Roadmap)
